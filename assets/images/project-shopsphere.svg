@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgShop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#022c22"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="cardGradShop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+    <linearGradient id="accentShop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="16" fill="url(#bgShop)"/>
+  <!-- Window Header -->
+  <rect width="600" height="42" rx="16" fill="#134e4a"/>
+  <rect y="30" width="600" height="12" fill="#134e4a"/>
+  <circle cx="25" cy="21" r="6" fill="#ef4444"/>
+  <circle cx="45" cy="21" r="6" fill="#f59e0b"/>
+  <circle cx="65" cy="21" r="6" fill="#10b981"/>
+  <rect x="100" y="10" width="300" height="22" rx="6" fill="#042f2e"/>
+  <text x="120" y="25" fill="#5eead4" font-family="monospace" font-size="11">https://shopsphere.store/products</text>
+  <!-- Cart badge in header -->
+  <rect x="520" y="10" width="55" height="22" rx="6" fill="url(#accentShop)"/>
+  <text x="547" y="25" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">Cart (3)</text>
+
+  <!-- Banner -->
+  <rect x="25" y="55" width="550" height="85" rx="10" fill="url(#cardGradShop)" stroke="rgba(16, 185, 129, 0.3)"/>
+  <text x="50" y="90" fill="#ffffff" font-family="sans-serif" font-size="18" font-weight="bold">Summer Tech Sale • Up to 40% Off</text>
+  <text x="50" y="112" fill="#a7f3d0" font-family="sans-serif" font-size="11">Explore trending developer gadgets, mechanical keyboards &amp; gear.</text>
+
+  <!-- Product Grid -->
+  <!-- Product 1 -->
+  <rect x="25" y="155" width="170" height="180" rx="10" fill="#064e3b" opacity="0.7" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="40" y="170" width="140" height="80" rx="6" fill="#0f766e" opacity="0.6"/>
+  <text x="110" y="215" fill="#5eead4" font-family="sans-serif" font-size="20" text-anchor="middle">⌨️</text>
+  <rect x="40" y="260" width="90" height="10" rx="3" fill="#ffffff"/>
+  <text x="40" y="288" fill="#10b981" font-family="sans-serif" font-size="14" font-weight="bold">$129.00</text>
+  <rect x="130" y="272" width="50" height="22" rx="5" fill="url(#accentShop)"/>
+  <text x="155" y="286" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">Add</text>
+
+  <!-- Product 2 -->
+  <rect x="215" y="155" width="170" height="180" rx="10" fill="#064e3b" opacity="0.7" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="230" y="170" width="140" height="80" rx="6" fill="#0f766e" opacity="0.6"/>
+  <text x="300" y="215" fill="#5eead4" font-family="sans-serif" font-size="20" text-anchor="middle">🎧</text>
+  <rect x="230" y="260" width="105" height="10" rx="3" fill="#ffffff"/>
+  <text x="230" y="288" fill="#10b981" font-family="sans-serif" font-size="14" font-weight="bold">$199.00</text>
+  <rect x="320" y="272" width="50" height="22" rx="5" fill="url(#accentShop)"/>
+  <text x="345" y="286" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">Add</text>
+
+  <!-- Product 3 -->
+  <rect x="405" y="155" width="170" height="180" rx="10" fill="#064e3b" opacity="0.7" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="420" y="170" width="140" height="80" rx="6" fill="#0f766e" opacity="0.6"/>
+  <text x="490" y="215" fill="#5eead4" font-family="sans-serif" font-size="20" text-anchor="middle">💻</text>
+  <rect x="420" y="260" width="80" height="10" rx="3" fill="#ffffff"/>
+  <text x="420" y="288" fill="#10b981" font-family="sans-serif" font-size="14" font-weight="bold">$899.00</text>
+  <rect x="510" y="272" width="50" height="22" rx="5" fill="url(#accentShop)"/>
+  <text x="535" y="286" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">Add</text>
+</svg>

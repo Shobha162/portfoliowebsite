@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgSolar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+    <linearGradient id="solarAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="sunGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="16" fill="url(#bgSolar)"/>
+  <!-- Header -->
+  <rect width="600" height="42" rx="16" fill="#134e4a"/>
+  <rect y="30" width="600" height="12" fill="#134e4a"/>
+  <circle cx="25" cy="21" r="6" fill="#ef4444"/>
+  <circle cx="45" cy="21" r="6" fill="#f59e0b"/>
+  <circle cx="65" cy="21" r="6" fill="#10b981"/>
+  <rect x="100" y="10" width="280" height="22" rx="6" fill="#042f2e"/>
+  <text x="120" y="25" fill="#5eead4" font-family="monospace" font-size="11">https://tricityengineers.in/</text>
+  <rect x="470" y="10" width="110" height="22" rx="6" fill="url(#solarAccent)"/>
+  <text x="525" y="25" fill="#022c22" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">Solar Energy ☀️</text>
+
+  <!-- Banner -->
+  <rect x="25" y="58" width="550" height="110" rx="10" fill="#042f2e" stroke="rgba(16, 185, 129, 0.3)"/>
+  <text x="50" y="94" fill="#ffffff" font-family="sans-serif" font-size="20" font-weight="bold">Tricity Engineers — Solar EPC &amp; Engineering</text>
+  <text x="50" y="118" fill="#a7f3d0" font-family="sans-serif" font-size="11">Rooftop Solar Solutions, PM Surya Ghar Vendor &amp; Commercial EPC (Mohali &amp; Chandigarh)</text>
+  
+  <rect x="50" y="132" width="160" height="24" rx="4" fill="url(#solarAccent)"/>
+  <text x="130" y="148" fill="#022c22" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">Calculate Solar Savings ⚡</text>
+
+  <!-- Metrics / Service Highlights -->
+  <rect x="25" y="180" width="170" height="155" rx="8" fill="#042f2e" stroke="rgba(255,255,255,0.06)"/>
+  <text x="110" y="225" fill="#f59e0b" font-family="sans-serif" font-size="24" text-anchor="middle">🏡</text>
+  <text x="38" y="260" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="bold">Rooftop Solar</text>
+  <text x="38" y="280" fill="#6ee7b7" font-family="sans-serif" font-size="9">3kW to 10kW On-Grid Plants</text>
+  <text x="38" y="310" fill="#5eead4" font-family="sans-serif" font-size="10" font-weight="bold">PM Surya Ghar Subsidy →</text>
+
+  <rect x="215" y="180" width="170" height="155" rx="8" fill="#042f2e" stroke="rgba(255,255,255,0.06)"/>
+  <text x="300" y="225" fill="#38bdf8" font-family="sans-serif" font-size="24" text-anchor="middle">🏭</text>
+  <text x="228" y="260" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="bold">Commercial EPC</text>
+  <text x="228" y="280" fill="#6ee7b7" font-family="sans-serif" font-size="9">Industrial Power Plants</text>
+  <text x="228" y="310" fill="#5eead4" font-family="sans-serif" font-size="10" font-weight="bold">Industrial Solutions →</text>
+
+  <rect x="405" y="180" width="170" height="155" rx="8" fill="#042f2e" stroke="rgba(255,255,255,0.06)"/>
+  <text x="490" y="225" fill="#fde047" font-family="sans-serif" font-size="24" text-anchor="middle">🌱</text>
+  <text x="418" y="260" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="bold">Net Metering</text>
+  <text x="418" y="280" fill="#6ee7b7" font-family="sans-serif" font-size="9">End-to-End DISCOM Approval</text>
+  <text x="418" y="310" fill="#5eead4" font-family="sans-serif" font-size="10" font-weight="bold">Get Free Consultation →</text>
+</svg>

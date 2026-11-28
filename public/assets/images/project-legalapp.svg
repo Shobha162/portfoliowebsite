@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgLegalApp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#022c22"/>
+      <stop offset="60%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="playBadge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="16" fill="url(#bgLegalApp)"/>
+  <!-- Window Header -->
+  <rect width="600" height="42" rx="16" fill="#042f2e"/>
+  <rect y="30" width="600" height="12" fill="#042f2e"/>
+  <circle cx="25" cy="21" r="6" fill="#ef4444"/>
+  <circle cx="45" cy="21" r="6" fill="#f59e0b"/>
+  <circle cx="65" cy="21" r="6" fill="#10b981"/>
+  <rect x="100" y="10" width="310" height="22" rx="6" fill="#022c22"/>
+  <text x="120" y="25" fill="#a7f3d0" font-family="monospace" font-size="11">Google Play • com.legalpapers.india</text>
+
+  <!-- Google Play Banner Header -->
+  <rect x="25" y="60" width="340" height="260" rx="12" fill="#064e3b" opacity="0.7" stroke="rgba(255,255,255,0.1)"/>
+  <text x="45" y="95" fill="#ffffff" font-family="sans-serif" font-size="18" font-weight="bold">Legal Papers India: App</text>
+  <text x="45" y="115" fill="#6ee7b7" font-family="sans-serif" font-size="10">Official Android App for Business Compliance &amp; Tracking</text>
+
+  <!-- App stats -->
+  <rect x="45" y="135" width="80" height="40" rx="6" fill="#042f2e"/>
+  <text x="85" y="153" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">4.8 ★</text>
+  <text x="85" y="167" fill="#a7f3d0" font-family="sans-serif" font-size="8" text-anchor="middle">100+ Reviews</text>
+
+  <rect x="135" y="135" width="90" height="40" rx="6" fill="#042f2e"/>
+  <text x="180" y="153" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">5,000+</text>
+  <text x="180" y="167" fill="#a7f3d0" font-family="sans-serif" font-size="8" text-anchor="middle">Downloads</text>
+
+  <rect x="235" y="135" width="110" height="40" rx="6" fill="#042f2e"/>
+  <text x="290" y="153" fill="#10b981" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Verified</text>
+  <text x="290" y="167" fill="#a7f3d0" font-family="sans-serif" font-size="8" text-anchor="middle">Play Protect</text>
+
+  <!-- Feature List -->
+  <rect x="45" y="190" width="300" height="26" rx="4" fill="#042f2e"/>
+  <text x="55" y="207" fill="#e2e8f0" font-family="sans-serif" font-size="9">✓ Real-time GST &amp; FSSAI Application Status Tracking</text>
+
+  <rect x="45" y="222" width="300" height="26" rx="4" fill="#042f2e"/>
+  <text x="55" y="239" fill="#e2e8f0" font-family="sans-serif" font-size="9">✓ Encrypted Document Vault &amp; One-Click Uploads</text>
+
+  <rect x="45" y="254" width="300" height="26" rx="4" fill="#042f2e"/>
+  <text x="55" y="271" fill="#e2e8f0" font-family="sans-serif" font-size="9">✓ Instant Push Notifications for Government Approvals</text>
+
+  <!-- Phone Mockup on Right -->
+  <rect x="390" y="55" width="180" height="275" rx="24" fill="#011f18" stroke="#10b981" stroke-width="2.5"/>
+  <rect x="445" y="62" width="70" height="10" rx="5" fill="#042f2e"/>
+  <circle cx="500" cy="67" r="2.5" fill="#10b981"/>
+  
+  <rect x="405" y="85" width="150" height="50" rx="8" fill="#064e3b"/>
+  <text x="480" y="105" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">Track Application</text>
+  <text x="480" y="122" fill="#5eead4" font-family="sans-serif" font-size="8" text-anchor="middle">#GST-2026-9812</text>
+
+  <rect x="405" y="145" width="150" height="90" rx="8" fill="#042f2e"/>
+  <text x="415" y="165" fill="#ffffff" font-family="sans-serif" font-size="8" font-weight="bold">Step 1: Document Upload ✓</text>
+  <text x="415" y="185" fill="#ffffff" font-family="sans-serif" font-size="8" font-weight="bold">Step 2: CA Review ✓</text>
+  <text x="415" y="205" fill="#fde047" font-family="sans-serif" font-size="8" font-weight="bold">Step 3: Dept Verification ⏳</text>
+  <text x="415" y="225" fill="#94a3b8" font-family="sans-serif" font-size="8">Step 4: Certificate Issue</text>
+
+  <rect x="405" y="250" width="150" height="30" rx="6" fill="url(#playBadge)"/>
+  <text x="480" y="269" fill="#ffffff" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">▶ Open in Play Store</text>
+</svg>

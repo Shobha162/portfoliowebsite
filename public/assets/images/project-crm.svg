@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgCrm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accentCrm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="16" fill="url(#bgCrm)"/>
+  <!-- Window Header -->
+  <rect width="600" height="42" rx="16" fill="#1e293b"/>
+  <rect y="30" width="600" height="12" fill="#1e293b"/>
+  <circle cx="25" cy="21" r="6" fill="#ef4444"/>
+  <circle cx="45" cy="21" r="6" fill="#f59e0b"/>
+  <circle cx="65" cy="21" r="6" fill="#10b981"/>
+  <rect x="100" y="10" width="280" height="22" rx="6" fill="#0f172a"/>
+  <text x="120" y="25" fill="#94a3b8" font-family="monospace" font-size="11">https://crm-enterprise.app/dashboard</text>
+
+  <!-- Left Sidebar Navigation -->
+  <rect x="18" y="55" width="115" height="290" rx="10" fill="#1e293b" opacity="0.7"/>
+  <rect x="28" y="70" width="95" height="18" rx="5" fill="url(#accentCrm)"/>
+  <text x="75" y="83" fill="#ffffff" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">Dashboard</text>
+  <rect x="28" y="98" width="95" height="16" rx="4" fill="#334155"/>
+  <text x="75" y="110" fill="#cbd5e1" font-family="sans-serif" font-size="9" text-anchor="middle">Customers</text>
+  <rect x="28" y="122" width="95" height="16" rx="4" fill="#334155"/>
+  <text x="75" y="134" fill="#cbd5e1" font-family="sans-serif" font-size="9" text-anchor="middle">Employees</text>
+  <rect x="28" y="146" width="95" height="16" rx="4" fill="#334155"/>
+  <text x="75" y="158" fill="#cbd5e1" font-family="sans-serif" font-size="9" text-anchor="middle">Suppliers</text>
+  <rect x="28" y="170" width="95" height="16" rx="4" fill="#334155"/>
+  <text x="75" y="182" fill="#cbd5e1" font-family="sans-serif" font-size="9" text-anchor="middle">Orders</text>
+  <rect x="28" y="194" width="95" height="16" rx="4" fill="#334155"/>
+  <text x="75" y="206" fill="#cbd5e1" font-family="sans-serif" font-size="9" text-anchor="middle">Tasks</text>
+
+  <!-- Metric Cards Row -->
+  <rect x="145" y="55" width="135" height="60" rx="8" fill="#1e293b" stroke="rgba(255,255,255,0.06)"/>
+  <text x="157" y="74" fill="#94a3b8" font-family="sans-serif" font-size="9">TOTAL REVENUE</text>
+  <text x="157" y="98" fill="#38bdf8" font-family="sans-serif" font-size="16" font-weight="bold">₹28.4 Lakh</text>
+
+  <rect x="290" y="55" width="135" height="60" rx="8" fill="#1e293b" stroke="rgba(255,255,255,0.06)"/>
+  <text x="302" y="74" fill="#94a3b8" font-family="sans-serif" font-size="9">ACTIVE CLIENTS</text>
+  <text x="302" y="98" fill="#a855f7" font-family="sans-serif" font-size="16" font-weight="bold">1,240+</text>
+
+  <rect x="435" y="55" width="145" height="60" rx="8" fill="#1e293b" stroke="rgba(255,255,255,0.06)"/>
+  <text x="447" y="74" fill="#94a3b8" font-family="sans-serif" font-size="9">PENDING ORDERS</text>
+  <text x="447" y="98" fill="#10b981" font-family="sans-serif" font-size="16" font-weight="bold">42 Orders</text>
+
+  <!-- Main Chart Section -->
+  <rect x="145" y="125" width="435" height="145" rx="10" fill="#1e293b" stroke="rgba(255,255,255,0.08)"/>
+  <text x="160" y="146" fill="#f8fafc" font-family="sans-serif" font-size="11" font-weight="bold">Sales &amp; Customer Growth (Recharts/Chart.js)</text>
+  
+  <!-- Line chart simulation -->
+  <path d="M165,240 C210,210 250,225 300,185 C350,150 400,190 450,160 L540,175" fill="none" stroke="#6366f1" stroke-width="3"/>
+  <path d="M165,240 C210,210 250,225 300,185 C350,150 400,190 450,160 L540,175 L540,250 L165,250 Z" fill="#6366f1" fill-opacity="0.12"/>
+  <circle cx="300" cy="185" r="4" fill="#6366f1" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="450" cy="160" r="4" fill="#06b6d4" stroke="#ffffff" stroke-width="2"/>
+
+  <!-- Action Bar at Bottom -->
+  <rect x="145" y="280" width="140" height="30" rx="6" fill="#312e81"/>
+  <text x="215" y="299" fill="#c7d2fe" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">📄 Export PDF Report</text>
+
+  <rect x="295" y="280" width="135" height="30" rx="6" fill="#064e3b"/>
+  <text x="362" y="299" fill="#a7f3d0" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">📊 Export to Excel</text>
+
+  <rect x="440" y="280" width="140" height="30" rx="6" fill="url(#accentCrm)"/>
+  <text x="510" y="299" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">+ New Customer</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgDev" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="btnGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <!-- Background Container -->
+  <rect width="600" height="360" rx="16" fill="url(#bgDev)"/>
+  <!-- Browser Window Header -->
+  <rect width="600" height="42" rx="16" fill="#1e293b"/>
+  <rect y="30" width="600" height="12" fill="#1e293b"/>
+  <circle cx="25" cy="21" r="6" fill="#ef4444"/>
+  <circle cx="45" cy="21" r="6" fill="#f59e0b"/>
+  <circle cx="65" cy="21" r="6" fill="#10b981"/>
+  <rect x="100" y="10" width="320" height="22" rx="6" fill="#0f172a"/>
+  <text x="120" y="25" fill="#64748b" font-family="monospace" font-size="11">https://devconnect.app/feed</text>
+
+  <!-- Sidebar -->
+  <rect x="20" y="58" width="120" height="280" rx="10" fill="#1e293b" opacity="0.6"/>
+  <rect x="35" y="75" width="90" height="12" rx="4" fill="#6366f1"/>
+  <rect x="35" y="100" width="70" height="8" rx="4" fill="#475569"/>
+  <rect x="35" y="118" width="80" height="8" rx="4" fill="#475569"/>
+  <rect x="35" y="136" width="65" height="8" rx="4" fill="#475569"/>
+  <rect x="35" y="154" width="75" height="8" rx="4" fill="#475569"/>
+
+  <!-- Main Feed Card 1 -->
+  <rect x="155" y="58" width="425" height="135" rx="12" fill="url(#cardGrad)" stroke="rgba(255,255,255,0.1)"/>
+  <circle cx="180" cy="85" r="14" fill="#8b5cf6"/>
+  <rect x="205" y="78" width="110" height="10" rx="3" fill="#ffffff"/>
+  <rect x="205" y="93" width="70" height="6" rx="2" fill="#94a3b8"/>
+  <rect x="175" y="112" width="380" height="8" rx="3" fill="#cbd5e1"/>
+  <rect x="175" y="126" width="340" height="8" rx="3" fill="#94a3b8"/>
+  <!-- Code snippet block -->
+  <rect x="175" y="142" width="380" height="40" rx="6" fill="#0b0f19"/>
+  <text x="190" y="166" fill="#38bdf8" font-family="monospace" font-size="11">const [posts, setPosts] = useState([]);</text>
+
+  <!-- Main Feed Card 2 -->
+  <rect x="155" y="205" width="425" height="130" rx="12" fill="#1e293b" opacity="0.8" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="180" cy="230" r="14" fill="#06b6d4"/>
+  <rect x="205" y="224" width="140" height="10" rx="3" fill="#ffffff"/>
+  <rect x="205" y="239" width="90" height="6" rx="2" fill="#94a3b8"/>
+  <rect x="175" y="258" width="385" height="8" rx="3" fill="#cbd5e1"/>
+  <rect x="175" y="272" width="320" height="8" rx="3" fill="#94a3b8"/>
+  <!-- Action button -->
+  <rect x="175" y="294" width="80" height="24" rx="6" fill="url(#btnGrad)"/>
+  <text x="215" y="310" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">Connect</text>
+</svg>

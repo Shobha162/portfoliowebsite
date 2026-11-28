@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgErp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181b"/>
+      <stop offset="50%" stop-color="#27272a"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <linearGradient id="amberAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="16" fill="url(#bgErp)"/>
+  <!-- Header Bar -->
+  <rect width="600" height="42" rx="16" fill="#27272a"/>
+  <rect y="30" width="600" height="12" fill="#27272a"/>
+  <circle cx="25" cy="21" r="6" fill="#ef4444"/>
+  <circle cx="45" cy="21" r="6" fill="#f59e0b"/>
+  <circle cx="65" cy="21" r="6" fill="#10b981"/>
+  <rect x="100" y="10" width="280" height="22" rx="6" fill="#18181b"/>
+  <text x="120" y="25" fill="#a1a1aa" font-family="monospace" font-size="11">https://enterprise-erp.internal/finance</text>
+
+  <!-- In Progress Pill -->
+  <rect x="475" y="10" width="105" height="22" rx="6" fill="url(#amberAccent)"/>
+  <text x="527" y="25" fill="#ffffff" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">⚙ Active Build</text>
+
+  <!-- Top Metrics -->
+  <rect x="25" y="55" width="170" height="65" rx="8" fill="#27272a" stroke="rgba(255,255,255,0.06)"/>
+  <text x="40" y="76" fill="#a1a1aa" font-family="sans-serif" font-size="9">INVOICES GENERATED</text>
+  <text x="40" y="102" fill="#fafafa" font-family="sans-serif" font-size="18" font-weight="bold">₹84.2 Lakh</text>
+
+  <rect x="215" y="55" width="170" height="65" rx="8" fill="#27272a" stroke="rgba(255,255,255,0.06)"/>
+  <text x="230" y="76" fill="#a1a1aa" font-family="sans-serif" font-size="9">ACCOUNTS RECEIVABLE</text>
+  <text x="230" y="102" fill="#f59e0b" font-family="sans-serif" font-size="18" font-weight="bold">₹12.6 Lakh</text>
+
+  <rect x="405" y="55" width="170" height="65" rx="8" fill="#27272a" stroke="rgba(255,255,255,0.06)"/>
+  <text x="420" y="76" fill="#a1a1aa" font-family="sans-serif" font-size="9">TAX &amp; GST ACCURACY</text>
+  <text x="420" y="102" fill="#10b981" font-family="sans-serif" font-size="18" font-weight="bold">100.0%</text>
+
+  <!-- Ledger Table View -->
+  <rect x="25" y="132" width="550" height="195" rx="10" fill="#27272a" stroke="rgba(255,255,255,0.06)"/>
+  <text x="45" y="156" fill="#fafafa" font-family="sans-serif" font-size="12" font-weight="bold">Financial General Ledger &amp; Tax Audit</text>
+
+  <!-- Table Header -->
+  <rect x="40" y="170" width="520" height="26" rx="4" fill="#3f3f46"/>
+  <text x="55" y="187" fill="#cbd5e1" font-family="monospace" font-size="9" font-weight="bold">TXN ID</text>
+  <text x="160" y="187" fill="#cbd5e1" font-family="monospace" font-size="9" font-weight="bold">ACCOUNT / CLIENT</text>
+  <text x="320" y="187" fill="#cbd5e1" font-family="monospace" font-size="9" font-weight="bold">AMOUNT</text>
+  <text x="430" y="187" fill="#cbd5e1" font-family="monospace" font-size="9" font-weight="bold">STATUS</text>
+
+  <!-- Table Row 1 -->
+  <rect x="40" y="202" width="520" height="26" rx="4" fill="#18181b"/>
+  <text x="55" y="219" fill="#93c5fd" font-family="monospace" font-size="9">#TX-901</text>
+  <text x="160" y="219" fill="#f4f4f5" font-family="sans-serif" font-size="9">Apex Logistics India</text>
+  <text x="320" y="219" fill="#10b981" font-family="monospace" font-size="9" font-weight="bold">₹2,45,000</text>
+  <text x="430" y="219" fill="#10b981" font-family="sans-serif" font-size="9">Reconciled</text>
+
+  <!-- Table Row 2 -->
+  <rect x="40" y="234" width="520" height="26" rx="4" fill="#27272a"/>
+  <text x="55" y="251" fill="#93c5fd" font-family="monospace" font-size="9">#TX-902</text>
+  <text x="160" y="251" fill="#f4f4f5" font-family="sans-serif" font-size="9">Nexus Tech Pvt Ltd</text>
+  <text x="320" y="251" fill="#10b981" font-family="monospace" font-size="9" font-weight="bold">₹1,80,500</text>
+  <text x="430" y="251" fill="#10b981" font-family="sans-serif" font-size="9">Reconciled</text>
+
+  <!-- Table Row 3 -->
+  <rect x="40" y="266" width="520" height="26" rx="4" fill="#18181b"/>
+  <text x="55" y="283" fill="#93c5fd" font-family="monospace" font-size="9">#TX-903</text>
+  <text x="160" y="283" fill="#f4f4f5" font-family="sans-serif" font-size="9">Zenith Global Corp</text>
+  <text x="320" y="283" fill="#f59e0b" font-family="monospace" font-size="9" font-weight="bold">₹4,12,000</text>
+  <text x="430" y="283" fill="#f59e0b" font-family="sans-serif" font-size="9">Pending GST</text>
+
+  <text x="45" y="315" fill="#a1a1aa" font-family="sans-serif" font-size="8">Modular Architecture: React 19 • Redux Toolkit • Scalable Invoicing Engine • Custom Financial Ledger</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgTech" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="16" fill="url(#bgTech)"/>
+  <!-- Header -->
+  <rect width="600" height="42" rx="16" fill="#1e293b"/>
+  <rect y="30" width="600" height="12" fill="#1e293b"/>
+  <circle cx="25" cy="21" r="6" fill="#ef4444"/>
+  <circle cx="45" cy="21" r="6" fill="#f59e0b"/>
+  <circle cx="65" cy="21" r="6" fill="#10b981"/>
+  <rect x="100" y="10" width="280" height="22" rx="6" fill="#0f172a"/>
+  <text x="120" y="25" fill="#38bdf8" font-family="monospace" font-size="11">https://techsshastra.com/</text>
+  <rect x="480" y="10" width="95" height="22" rx="6" fill="url(#cyanGrad)"/>
+  <text x="527" y="25" fill="#ffffff" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">Tech Media ⚡</text>
+
+  <!-- Hero Article Card -->
+  <rect x="25" y="58" width="550" height="135" rx="10" fill="#1e293b" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="38" y="70" width="180" height="110" rx="8" fill="#0284c7" opacity="0.3"/>
+  <text x="128" y="130" fill="#38bdf8" font-family="sans-serif" font-size="28" text-anchor="middle">💻📱</text>
+  
+  <rect x="235" y="75" width="80" height="18" rx="4" fill="url(#cyanGrad)"/>
+  <text x="275" y="88" fill="#ffffff" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">HOT TECH</text>
+  <text x="235" y="118" fill="#ffffff" font-family="sans-serif" font-size="16" font-weight="bold">TechsShastra — Tech Media &amp; News Portal</text>
+  <text x="235" y="138" fill="#94a3b8" font-family="sans-serif" font-size="10">High-traffic portal featuring latest consumer technology, smartphones, AI &amp; reviews.</text>
+  <rect x="235" y="152" width="120" height="22" rx="4" fill="#334155"/>
+  <text x="295" y="166" fill="#38bdf8" font-family="sans-serif" font-size="9" text-anchor="middle">Read Full Story →</text>
+
+  <!-- 3 Trending Article Cards -->
+  <rect x="25" y="205" width="170" height="130" rx="8" fill="#1e293b" stroke="rgba(255,255,255,0.06)"/>
+  <rect x="38" y="218" width="144" height="45" rx="5" fill="#0f172a"/>
+  <text x="110" y="245" fill="#38bdf8" font-family="sans-serif" font-size="14" text-anchor="middle">🤖 AI Advancements</text>
+  <text x="38" y="280" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold">Next-Gen Large Models</text>
+  <text x="38" y="300" fill="#64748b" font-family="sans-serif" font-size="8">5 min read • News</text>
+
+  <rect x="215" y="205" width="170" height="130" rx="8" fill="#1e293b" stroke="rgba(255,255,255,0.06)"/>
+  <rect x="228" y="218" width="144" height="45" rx="5" fill="#0f172a"/>
+  <text x="300" y="245" fill="#38bdf8" font-family="sans-serif" font-size="14" text-anchor="middle">📱 Flagship Devices</text>
+  <text x="228" y="280" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold">2026 Smartphone Trends</text>
+  <text x="228" y="300" fill="#64748b" font-family="sans-serif" font-size="8">4 min read • Reviews</text>
+
+  <rect x="405" y="205" width="170" height="130" rx="8" fill="#1e293b" stroke="rgba(255,255,255,0.06)"/>
+  <rect x="418" y="218" width="144" height="45" rx="5" fill="#0f172a"/>
+  <text x="490" y="245" fill="#38bdf8" font-family="sans-serif" font-size="14" text-anchor="middle">🔒 Cyber Security</text>
+  <text x="418" y="280" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold">Web Privacy &amp; Data</text>
+  <text x="418" y="300" fill="#64748b" font-family="sans-serif" font-size="8">3 min read • Analysis</text>
+</svg>

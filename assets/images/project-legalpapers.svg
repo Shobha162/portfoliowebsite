@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgLegal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#022c22"/>
+      <stop offset="60%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="16" fill="url(#bgLegal)"/>
+  <!-- Header Bar -->
+  <rect width="600" height="42" rx="16" fill="#042f2e"/>
+  <rect y="30" width="600" height="12" fill="#042f2e"/>
+  <circle cx="25" cy="21" r="6" fill="#ef4444"/>
+  <circle cx="45" cy="21" r="6" fill="#f59e0b"/>
+  <circle cx="65" cy="21" r="6" fill="#10b981"/>
+  <rect x="100" y="10" width="280" height="22" rx="6" fill="#022c22"/>
+  <text x="120" y="25" fill="#5eead4" font-family="monospace" font-size="11">https://legalpapersindia.in/portal</text>
+  <!-- Live Status Badge -->
+  <rect x="470" y="10" width="110" height="22" rx="6" fill="url(#badgeGrad)"/>
+  <text x="525" y="25" fill="#ffffff" font-family="sans-serif" font-size="9" font-weight="bold" text-anchor="middle">● Production Live</text>
+
+  <!-- Left: Portal Web View -->
+  <rect x="25" y="58" width="370" height="275" rx="10" fill="#064e3b" opacity="0.6" stroke="rgba(255,255,255,0.1)"/>
+  <!-- Top brand bar -->
+  <rect x="35" y="70" width="24" height="24" rx="6" fill="url(#goldGrad)"/>
+  <text x="47" y="87" fill="#0f172a" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">⚖️</text>
+  <text x="68" y="87" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="bold">Legal Papers India</text>
+  <text x="68" y="99" fill="#a7f3d0" font-family="sans-serif" font-size="8">Enterprise Regulatory &amp; Compliance Portal (40+ REST APIs)</text>
+
+  <!-- Service Cards Grid -->
+  <!-- Card 1 -->
+  <rect x="35" y="112" width="165" height="58" rx="6" fill="#042f2e"/>
+  <text x="45" y="129" fill="#fde68a" font-family="sans-serif" font-size="10" font-weight="bold">GST Filing &amp; Reg</text>
+  <text x="45" y="143" fill="#6ee7b7" font-family="sans-serif" font-size="8">Status: Verified (Active)</text>
+  <rect x="45" y="152" width="60" height="10" rx="3" fill="#10b981"/>
+  <text x="75" y="160" fill="#ffffff" font-family="sans-serif" font-size="7" font-weight="bold" text-anchor="middle">Approved</text>
+
+  <!-- Card 2 -->
+  <rect x="215" y="112" width="165" height="58" rx="6" fill="#042f2e"/>
+  <text x="225" y="129" fill="#fde68a" font-family="sans-serif" font-size="10" font-weight="bold">FSSAI License</text>
+  <text x="225" y="143" fill="#93c5fd" font-family="sans-serif" font-size="8">Doc Verification Step</text>
+  <rect x="225" y="152" width="60" height="10" rx="3" fill="#3b82f6"/>
+  <text x="255" y="160" fill="#ffffff" font-family="sans-serif" font-size="7" font-weight="bold" text-anchor="middle">In Review</text>
+
+  <!-- Card 3 -->
+  <rect x="35" y="180" width="165" height="58" rx="6" fill="#042f2e"/>
+  <text x="45" y="197" fill="#fde68a" font-family="sans-serif" font-size="10" font-weight="bold">Trademark Filing</text>
+  <text x="45" y="211" fill="#cbd5e1" font-family="sans-serif" font-size="8">Application #TM-8942</text>
+  <rect x="45" y="220" width="60" height="10" rx="3" fill="#f59e0b"/>
+  <text x="75" y="228" fill="#ffffff" font-family="sans-serif" font-size="7" font-weight="bold" text-anchor="middle">Processing</text>
+
+  <!-- Card 4 -->
+  <rect x="215" y="180" width="165" height="58" rx="6" fill="#042f2e"/>
+  <text x="225" y="197" fill="#fde68a" font-family="sans-serif" font-size="10" font-weight="bold">MCA Company Reg</text>
+  <text x="225" y="211" fill="#cbd5e1" font-family="sans-serif" font-size="8">CIN Generated</text>
+  <rect x="225" y="220" width="60" height="10" rx="3" fill="#10b981"/>
+  <text x="255" y="228" fill="#ffffff" font-family="sans-serif" font-size="7" font-weight="bold" text-anchor="middle">Completed</text>
+
+  <!-- Secure Document Vault Bar -->
+  <rect x="35" y="250" width="345" height="35" rx="6" fill="#0f766e" opacity="0.6"/>
+  <text x="50" y="272" fill="#ffffff" font-family="sans-serif" font-size="9" font-weight="bold">🔒 Secure Document Vault (JWT Multi-Role Access)</text>
+
+  <!-- Right: Mobile App Simulation (Published on Play Store) -->
+  <rect x="415" y="58" width="160" height="275" rx="20" fill="#022c22" stroke="#10b981" stroke-width="2"/>
+  <!-- Phone Notch -->
+  <rect x="460" y="65" width="70" height="10" rx="5" fill="#042f2e"/>
+  <circle cx="515" cy="70" r="2" fill="#10b981"/>
+  <!-- App content inside phone -->
+  <text x="495" y="100" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">Legal Papers App</text>
+  <rect x="430" y="112" width="130" height="26" rx="5" fill="#042f2e"/>
+  <text x="495" y="128" fill="#5eead4" font-family="sans-serif" font-size="8" text-anchor="middle">Track Application</text>
+  <!-- Steps -->
+  <rect x="430" y="148" width="130" height="60" rx="6" fill="#064e3b"/>
+  <text x="440" y="165" fill="#ffffff" font-family="sans-serif" font-size="8" font-weight="bold">Step 1: Upload Docs ✓</text>
+  <text x="440" y="180" fill="#ffffff" font-family="sans-serif" font-size="8" font-weight="bold">Step 2: CA Verification ✓</text>
+  <text x="440" y="195" fill="#fde68a" font-family="sans-serif" font-size="8" font-weight="bold">Step 3: Govt Issuance ...</text>
+
+  <!-- Google Play badge container -->
+  <rect x="430" y="222" width="130" height="30" rx="6" fill="#111827" stroke="rgba(255,255,255,0.2)"/>
+  <text x="495" y="240" fill="#ffffff" font-family="sans-serif" font-size="8" font-weight="bold" text-anchor="middle">▶ Google Play Store</text>
+  <text x="495" y="270" fill="#a7f3d0" font-family="sans-serif" font-size="8" text-anchor="middle">Published Android App</text>
+</svg>
