@@ -17,14 +17,16 @@ import './styles/style.css';
 
 export default function App() {
   const [theme, setTheme] = useState(() => {
-    return localStorage.getItem('site-theme') || 'dark';
+    // Default to 'light' mode as requested
+    const saved = localStorage.getItem('portfolio-theme');
+    return saved ? saved : 'light';
   });
   const [selectedProject, setSelectedProject] = useState(null);
   const [toasts, setToasts] = useState([]);
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('site-theme', theme);
+    localStorage.setItem('portfolio-theme', theme);
   }, [theme]);
 
   const toggleTheme = () => {
