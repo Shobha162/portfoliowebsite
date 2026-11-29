@@ -19,6 +19,7 @@
   * Revenue Manager @ OCPL Tech (Opulentia Cresco Pvt Ltd) (Mar 2024 – Aug 2024)
 * **Education:** Bachelor of Science (B.Sc) - Mathematics (PCM), Kumaun University, Nainital (Jul 2016 – Nov 2019)
 * **GitHub Profile:** [https://github.com/Shobha162](https://github.com/Shobha162)
+* **GitHub Repository:** [https://github.com/Shobha162/portfoliowebsite](https://github.com/Shobha162/portfoliowebsite)
 * **LinkedIn Profile:** [https://www.linkedin.com/in/shobha-sharma3/](https://www.linkedin.com/in/shobha-sharma3/)
 * **Email:** siyurawal100@gmail.com
 * **Primary Tech Stack:** React 19, React Router v7 (Multi-Route SPA), Redux Toolkit, Node.js, Express.js, MongoDB, RESTful APIs, Tailwind CSS, JavaScript (ES6+), Vite.
