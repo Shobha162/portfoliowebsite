@@ -21,7 +21,7 @@
 * **GitHub Profile:** [https://github.com/Shobha162](https://github.com/Shobha162)
 * **LinkedIn Profile:** [https://www.linkedin.com/in/shobha-sharma3/](https://www.linkedin.com/in/shobha-sharma3/)
 * **Email:** siyurawal100@gmail.com
-* **Primary Tech Stack:** React 19, Redux Toolkit, Node.js, Express.js, MongoDB, RESTful APIs, Tailwind CSS, JavaScript (ES6+), Vite.
+* **Primary Tech Stack:** React 19, React Router v7 (Multi-Route SPA), Redux Toolkit, Node.js, Express.js, MongoDB, RESTful APIs, Tailwind CSS, JavaScript (ES6+), Vite.
 
 ---
 
@@ -115,25 +115,33 @@ All projects are categorized and rendered dynamically via `src/data/portfolioDat
 ├── vite.config.js               # Vite 8 config (Port 5173)
 ├── package.json                 # React 19, Lucide React, Vite
 ├── public/
+│   ├── _redirects               # Cloudflare Pages SPA rewrite rule (/* /index.html 200)
 │   ├── favicon.svg              # Branded gradient </> favicon
 │   ├── favicon.ico              # Standard fallback ICO favicon
 │   └── assets/images/           # High quality SVG mockups for all 10 projects
 ├── src/
-│   ├── App.jsx                  # Root App, Theme state management (default light)
-│   ├── main.jsx                 # React root mount
-│   ├── data/
-│   │   └── portfolioData.js     # Single source of truth for bio, 10 projects, skills, journey
+│   ├── App.jsx                  # Root App, Theme state & React Router routes
+│   ├── main.jsx                 # React root mount with BrowserRouter
+│   ├── pages/                   # Dedicated SPA Route Pages
+│   │   ├── HomePage.jsx         # / (Hero, Stats, Featured Work, Toolkit, CTAs)
+│   │   ├── AboutPage.jsx        # /about (Bio, PCM Math foundation, Koncept exp)
+│   │   ├── SkillsPage.jsx       # /skills (Filterable skill matrix & engineering standards)
+│   │   ├── ProjectsPage.jsx     # /projects (10 projects, category tabs, modal popup)
+│   │   ├── ExperiencePage.jsx   # /experience (Career & Education timeline)
+│   │   ├── ContactPage.jsx      # /contact (Direct connect form & channels)
+│   │   └── NotFoundPage.jsx     # 404 fallback page
 │   ├── components/
-│   │   ├── Navbar.jsx           # Sticky nav, logo badge, theme toggle, nav links
-│   │   ├── Hero.jsx             # Headline, typewriter, showcase card, CTA buttons
+│   │   ├── ScrollToTop.jsx      # Auto scroll to top on route change
+│   │   ├── Navbar.jsx           # NavLink-based active route navigation & theme toggle
+│   │   ├── Hero.jsx             # Headline, typewriter, showcase card, Link CTAs
 │   │   ├── Stats.jsx            # Highlight statistics
 │   │   ├── About.jsx            # Bio, PCM Math degree, Koncept Solutions card
 │   │   ├── Skills.jsx           # Frontend, Backend, Database, Tools filter tabs
-│   │   ├── Projects.jsx         # 10 projects with category filters (All, Apps, Websites, CRM, E-Com)
+│   │   ├── Projects.jsx         # 10 projects with category filters
 │   │   ├── ProjectModal.jsx     # Deep dive popup for each project
 │   │   ├── Timeline.jsx         # Real Experience & Education history
 │   │   ├── Contact.jsx          # Interactive contact form
-│   │   ├── Footer.jsx           # Clean footer with quick links
+│   │   ├── Footer.jsx           # Clean footer with quick route links
 │   │   ├── Toast.jsx            # Toast notifications
 │   │   └── Icons.jsx            # Branded SVGs (GitHub, LinkedIn)
 │   └── styles/
