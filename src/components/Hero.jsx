@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { ArrowRight, Mail, Zap, Rocket } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './Icons';
 
@@ -57,13 +58,13 @@ export default function Hero({ personal }) {
 
           {/* Action CTAs */}
           <div className="hero-cta-group">
-            <a href="#projects" className="btn btn-primary btn-interactive">
+            <Link to="/projects" className="btn btn-primary btn-interactive">
               <span>View My Projects</span>
               <ArrowRight size={18} />
-            </a>
-            <a href="#contact" className="btn btn-secondary btn-interactive">
+            </Link>
+            <Link to="/contact" className="btn btn-secondary btn-interactive">
               <span>Get In Touch</span>
-            </a>
+            </Link>
           </div>
 
           {/* Social Handles */}

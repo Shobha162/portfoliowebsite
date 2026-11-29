@@ -1,15 +1,19 @@
 import React, { useState, useEffect } from 'react';
+import { Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
-import Hero from './components/Hero';
-import Stats from './components/Stats';
-import About from './components/About';
-import Skills from './components/Skills';
-import Projects from './components/Projects';
-import ProjectModal from './components/ProjectModal';
-import Timeline from './components/Timeline';
-import Contact from './components/Contact';
 import Footer from './components/Footer';
+import ProjectModal from './components/ProjectModal';
 import Toast from './components/Toast';
+import ScrollToTop from './components/ScrollToTop';
+
+import HomePage from './pages/HomePage';
+import AboutPage from './pages/AboutPage';
+import SkillsPage from './pages/SkillsPage';
+import ProjectsPage from './pages/ProjectsPage';
+import ExperiencePage from './pages/ExperiencePage';
+import ContactPage from './pages/ContactPage';
+import NotFoundPage from './pages/NotFoundPage';
+
 import { portfolioData } from './data/portfolioData';
 
 import './styles/animations.css';
@@ -17,7 +21,7 @@ import './styles/style.css';
 
 export default function App() {
   const [theme, setTheme] = useState(() => {
-    // Default to 'light' mode as requested
+    // Default to 'light' mode
     const saved = localStorage.getItem('portfolio-theme');
     return saved ? saved : 'light';
   });
@@ -47,6 +51,9 @@ export default function App() {
 
   return (
     <div className="portfolio-app">
+      {/* Scroll to top automatically on route changes */}
+      <ScrollToTop />
+
       {/* Ambient Glowing Background */}
       <div className="ambient-background" aria-hidden="true">
         <div className="ambient-orb orb-1"></div>
@@ -55,62 +62,36 @@ export default function App() {
         <div className="grid-overlay"></div>
       </div>
 
-      {/* Navigation Bar */}
+      {/* Persistent Navigation Bar */}
       <Navbar
         theme={theme}
         toggleTheme={toggleTheme}
         personal={portfolioData.personal}
       />
 
+      {/* Client-Side Multi-Route Pages (SPA) */}
       <main>
-        {/* Hero Section */}
-        <Hero personal={portfolioData.personal} />
-
-        {/* Quick Highlights Stats */}
-        <Stats stats={portfolioData.stats} />
-
-        {/* About Section */}
-        <About
-          about={portfolioData.about}
-          personal={portfolioData.personal}
-        />
-
-        {/* Skills Section */}
-        <Skills
-          skills={portfolioData.skills}
-          categories={portfolioData.skillCategories}
-        />
-
-        {/* Projects Section */}
-        <Projects
-          projects={portfolioData.projects}
-          categories={portfolioData.projectCategories}
-          onSelectProject={setSelectedProject}
-        />
-
-        {/* Career Timeline */}
-        <Timeline
-          timeline={portfolioData.timeline}
-          categories={portfolioData.timelineCategories}
-        />
-
-        {/* Contact Section */}
-        <Contact
-          contact={portfolioData.contact}
-          onNotify={addToast}
-        />
+        <Routes>
+          <Route path="/" element={<HomePage onSelectProject={setSelectedProject} />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/skills" element={<SkillsPage />} />
+          <Route path="/projects" element={<ProjectsPage onSelectProject={setSelectedProject} />} />
+          <Route path="/experience" element={<ExperiencePage />} />
+          <Route path="/contact" element={<ContactPage onNotify={addToast} />} />
+          <Route path="*" element={<NotFoundPage />} />
+        </Routes>
       </main>
 
-      {/* Footer */}
+      {/* Persistent Footer */}
       <Footer personal={portfolioData.personal} />
 
-      {/* Deep-Dive Project Modal */}
+      {/* Interactive Project Modal */}
       <ProjectModal
         project={selectedProject}
         onClose={() => setSelectedProject(null)}
       />
 
-      {/* Notification Toast Alert */}
+      {/* Toast Notifications */}
       <Toast toasts={toasts} />
     </div>
   );
