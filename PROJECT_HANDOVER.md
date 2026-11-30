@@ -116,7 +116,6 @@ All projects are categorized and rendered dynamically via `src/data/portfolioDat
 ├── vite.config.js               # Vite 8 config (Port 5173)
 ├── package.json                 # React 19, Lucide React, Vite
 ├── public/
-│   ├── _redirects               # Cloudflare Pages SPA rewrite rule (/* /index.html 200)
 │   ├── favicon.svg              # Branded gradient </> favicon
 │   ├── favicon.ico              # Standard fallback ICO favicon
 │   └── assets/images/           # High quality SVG mockups for all 10 projects
