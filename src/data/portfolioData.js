@@ -11,7 +11,7 @@ export const portfolioData = {
       "UI/UX & Performance Craftsman"
     ],
     location: "Delhi NCR / New Delhi, India",
-    email: "shobhasharma.dev@gmail.com",
+    email: "shobha123402@gmail.com",
     phone: "+91 (Available on Request)",
     status: "Open to Full-Time Full Stack Developer Roles (Delhi NCR, Gurugram, Noida, Remote)",
     availableForHire: true,
@@ -21,7 +21,7 @@ export const portfolioData = {
     socialLinks: {
       github: "https://github.com/Shobha162",
       linkedin: "https://www.linkedin.com/in/shobha-sharma3/",
-      email: "mailto:shobhasharma.dev@gmail.com"
+      email: "mailto:shobha123402@gmail.com"
     }
   },
 
@@ -383,7 +383,7 @@ export const portfolioData = {
   contact: {
     heading: "Let's Build Something Amazing Together",
     subtitle: "I am actively open to Full-Time Full Stack Developer roles across Delhi NCR, Gurugram, Noida, and Remote worldwide. Feel free to connect!",
-    email: "shobhasharma.dev@gmail.com",
+    email: "shobha123402@gmail.com",
     phone: "+91 (Available on Request)",
     location: "Delhi NCR / New Delhi, India (Open to Remote Worldwide)",
     availability: "Immediate / Notice Period"
